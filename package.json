@@ -1,0 +1,45 @@
+{
+  "name": "@intentrail/core",
+  "version": "0.1.0",
+  "description": "Core schemas, types, validators, and error taxonomy for IntentRail",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src/",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "keywords": ["solana", "intent", "manifest", "transaction", "crypto"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/intentrail/intentrail"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
+
